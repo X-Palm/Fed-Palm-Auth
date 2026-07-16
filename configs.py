@@ -28,9 +28,9 @@ XPALM_LONG_SPECTRA  = ["phone-gesture", "phone-condition"]
 # ══════════════════════════════════════════════════════════════
 _BASE = {
     "dataset"          : "casiams",
-    "data_root"        : "/home/pai-ng/Jamal/CASIA-MS-ROI",
-    "xjtu_data_root"   : "/home/pai-ng/Jamal/XJTU-UP",
-    "xpalm_data_root"  : "/home/pai-ng/Jamal/xpalm",
+    "data_root"        : "./CASIA-MS-ROI",
+    "xjtu_data_root"   : "./XJTU-UP",
+    "xpalm_data_root"  : "./xpalm",
     "n_ids"            : 200,
     "k_test"           : 0.20,
     "gallery_ratio"    : 0.20,
