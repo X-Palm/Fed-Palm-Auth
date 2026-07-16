@@ -19,8 +19,8 @@ CONFIG_FEDPALM = {
     "dataset"          : "casiams",
 
     # ── Paths ──────────────────────────────────────────────────
-    "data_root"        : "/home/pai-ng/Jamal/CASIA-MS-ROI",
-    "xjtu_data_root"   : "/home/pai-ng/Jamal/XJTU-UP",
+    "data_root"        : "./CASIA-MS-ROI",
+    "xjtu_data_root"   : "./XJTU-UP",
 
     "base_results_dir" : "./rst_fedpalm_{dataset}",
 
