@@ -45,8 +45,8 @@ CONFIG_PSFED = {
     "dataset"          : "casiams",
 
     # ── Paths ──────────────────────────────────────────────────
-    "data_root"        : "/home/pai-ng/Jamal/CASIA-MS-ROI",
-    "xjtu_data_root"   : "/home/pai-ng/Jamal/XJTU-UP",
+    "data_root"        : "./CASIA-MS-ROI",
+    "xjtu_data_root"   : "./XJTU-UP",
     "base_results_dir" : "./rst_psfed_{dataset}",
 
     # Shared splits — same identity partitioning as main framework
